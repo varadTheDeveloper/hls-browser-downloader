@@ -1,0 +1,78 @@
+{
+  "name": "hls-browser-downloader",
+  "version": "0.1.0",
+  "description": "HLS video downloader and FFmpeg MP4 muxer for browser environments",
+
+  "keywords": [
+    "hls",
+    "m3u8",
+    "ffmpeg",
+    "ffmpeg-wasm",
+    "video",
+    "downloader",
+    "browser",
+    "streaming",
+    "mp4",
+    "typescript"
+  ],
+
+  "homepage": "https://github.com/varadTheDeveloper/hls-browser-downloader",
+
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/varadTheDeveloper/hls-browser-downloader.git"
+  },
+
+  "bugs": {
+    "url": "https://github.com/varadTheDeveloper/hls-browser-downloader/issues"
+  },
+
+  "license": "MIT",
+
+   "author": {
+    "name": "Varad Modhekar",
+    "email": "varadmodhekar@gmail.com",
+    "url": "https://github.com/varadTheDeveloper"
+  },
+
+  "type": "module",
+
+  "main": "./index.js",
+
+  "types": "./index.d.ts",
+
+  "exports": {
+    ".": {
+      "import": "./index.js",
+      "types": "./index.d.ts"
+    }
+  },
+
+  "files": [
+    "src",
+    "index.js",
+    "index.d.ts",
+    "README.md",
+    "LICENSE"
+  ],
+
+  "sideEffects": false,
+
+  "engines": {
+    "node": ">=18"
+  },
+
+  "scripts": {
+    "test": "echo \"No tests yet\"",
+    "check": "tsc --noEmit"
+  },
+
+  "dependencies": {
+    "@ffmpeg/ffmpeg": "^0.12.15",
+    "@ffmpeg/util": "^0.12.2"
+  },
+
+  "devDependencies": {
+    "typescript": "^6.0.3"
+  }
+}
